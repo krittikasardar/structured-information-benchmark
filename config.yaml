@@ -1,0 +1,58 @@
+# ==============================================
+# config.yaml — Central Pipeline Configuration
+# ==============================================
+
+# ---- Data Paths ----
+paths:
+  raw_data:         data/raw/
+  processed_data:   data/processed/
+  synthetic_data:   data/synthetic/
+  unstructured_data: data/unstructured/
+  database:         database/imdb_benchmark.db
+  tasks:            data/benchmark_tasks/
+  prompts:          prompts/task_prompts/
+  sql_ground_truth: results/sql_ground_truth/
+  outputs:          results/llm_outputs/gpt_5_3/
+  evaluation:       results/evaluation/
+
+# ---- IMDb Data Files ----
+imdb_files:
+  title_basics:     title.basics.tsv
+  title_ratings:    title.ratings.tsv
+  name_basics:      name.basics.tsv
+  title_crew:       title.crew.tsv
+  title_principals: title.principals.tsv
+
+# ---- Data Filtering (to keep dataset manageable) ----
+filters:
+  min_votes: 1000           # Minimum number of votes to include a title
+  min_year: 1990            # Only include titles from this year onward
+  title_types:              # Which title types to include
+    - movie
+    - tvSeries
+
+# ---- Benchmark Tasks ----
+tasks:
+  categories:
+    - aggregation
+    - multi_hop
+    - large_data
+    - filtering
+    - format_variation
+  num_tasks_per_category: 10
+
+# ---- LLM Settings ----
+llm:
+  provider: openai          # openai | anthropic | huggingface
+  model: gpt-4o             # Model name
+  temperature: 0.0          # 0.0 for deterministic answers
+  max_tokens: 512
+  retries: 3                # Number of retries on API error
+
+# ---- Evaluation ----
+evaluation:
+  output_file: results/evaluation/results.csv
+  metrics:
+    - exact_match
+    - partial_match
+    - f1_score

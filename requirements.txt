@@ -1,0 +1,43 @@
+# ==============================================
+# requirements.txt
+# Install with: pip install -r requirements.txt
+# ==============================================
+
+# ---- Core Data Processing ----
+pandas>=2.0.0
+numpy>=1.25.0
+
+# ---- Database ----
+# SQLite is built into Python — no extra install needed
+# For PostgreSQL (optional future extension):
+# psycopg2-binary>=2.9.0
+
+# ---- LLM API Clients ----
+openai>=1.30.0
+anthropic>=0.25.0
+
+# ---- Environment Variables ----
+python-dotenv>=1.0.0
+
+# ---- Configuration ----
+pyyaml>=6.0.1
+
+# ---- HTTP Requests (for Wikipedia API) ----
+requests>=2.31.0
+wikipedia-api>=0.6.0
+
+# ---- Evaluation & Metrics ----
+scikit-learn>=1.4.0
+
+# ---- Notebooks ----
+jupyter>=1.0.0
+ipykernel>=6.29.0
+
+# ---- Progress Bars ----
+tqdm>=4.66.0
+
+# ---- Logging ----
+loguru>=0.7.0
+
+# ---- Testing ----
+pytest>=8.0.0

@@ -1,0 +1,98 @@
+# ==============================================
+# Python cache/build files
+# ==============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+*.whl
+
+# ==============================================
+# Virtual environments
+# ==============================================
+venv/
+env/
+.venv/
+ENV/
+
+# ==============================================
+# Environment / secrets
+# ==============================================
+.env
+*.env
+!.env.example
+
+# ==============================================
+# Raw IMDb data / large original files
+# Keep raw source data local.
+# ==============================================
+data/raw/
+data/raw/*
+!data/raw/README.md
+
+# ==============================================
+# Databases
+# Local SQLite database files can be regenerated.
+# ==============================================
+*.db
+*.sqlite
+*.sqlite3
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+!database/README.md
+
+# ==============================================
+# Keep project transparency files
+# These are intentionally NOT ignored:
+# - data/processed/
+# - data/synthetic/
+# - data/unstructured/
+# - data/benchmark_tasks/
+# - sql/
+# - results/sql_ground_truth/
+# - results/llm_outputs/
+# - results/evaluation/
+# - prompts/
+# - docs/
+# ==============================================
+
+# ==============================================
+# Jupyter notebook checkpoints
+# ==============================================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ==============================================
+# IDE / editor files
+# ==============================================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ==============================================
+# OS files
+# ==============================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================================
+# Logs
+# ==============================================
+*.log
+logs/
+
+# ==============================================
+# Temporary files
+# ==============================================
+*.tmp
+*.bak
+*.swp
+~$*
